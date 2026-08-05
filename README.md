@@ -42,3 +42,30 @@ From the dashboard I could see a transaction lookup field so I put a number and 
 
 <img width="949" height="484" alt="2026-07-01_3" src="https://github.com/user-attachments/assets/f73ea07f-c059-4deb-a088-0ff9f150d2d7" />
 
+# Remediation
+1. Make sure the logged-in user owns the resource they are requesting.
+2. Don't trust IDs from the user. Verify that the ID belongs to the current user.
+3. Use access-control checks on the server, not just in the frontend.
+4. Return only data the user is allowed to see.
+5. Use unpredictable IDs such as UUIDs as an extra layer, but don't rely on them alone
+
+# Price Tampering (BOPLA) (v6)
+BOPLA (Broken Object Property Level Authorization) is a vulnerability where an application lets a user view or change object properties they should not have access to.
+
+# Exploitation
+To test this vulnerability, I manipulated the diesel price by adding a negative sign. When I sent the request, the total price reduced.
+
+<img width="948" height="302" alt="2026-07-01_5" src="https://github.com/user-attachments/assets/3563dfb2-64e8-4e1b-8580-e39f6630cbe4" />
+
+# Remediation
+1. Don't trust prices sent by the client.
+2. Get the actual price from the server/database.
+3. Calculate the total on the server, not in the browser.
+4. Ignore or reject unauthorized fields such as price, role, balance, or isAdmin.
+5. Use an allowlist of fields users are permitted to modify.
+6. Validate important values again on the server before saving the transaction.
+
+# SSRF (v5)
+SSRF (Server-Side Request Forgery) is a vulnerability where an attacker tricks a server into sending requests to a location the attacker should not be able to access.
+
+# Exploitation
