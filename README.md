@@ -23,3 +23,22 @@ HiveFuel is a fictional nationwide fuel distribution and gas station management 
 To setup our environment to be able to run the lab locally, we have to clone the repository as usual, go to the directory and run the command docker-compose up --build to start the docker
 
 <img width="1346" height="569" alt="2026-07-01_1" src="https://github.com/user-attachments/assets/4bca9eb5-8e6e-4f43-b4c8-89ad3789403c" />
+
+To confirm our docker is up and run and the URL we are browsing to, run the command docker ps
+
+<img width="1267" height="73" alt="2026-07-01_2" src="https://github.com/user-attachments/assets/da605404-5748-4432-ba97-90cb0f80912e" />
+
+From the image above, we can see that we are browsing to localhost using the port 9005. Copy and paste the URL in the browser to start testing.
+
+# IDOR — Transaction History (v2)
+IDOR (Insecure Direct Object Reference) is a vulnerability where an application lets a user access someone else’s data by changing an identifier, without properly checking permission.
+
+# Exploitation
+I created an account and login.  
+
+<img width="945" height="285" alt="2026-07-01_4" src="https://github.com/user-attachments/assets/7d1685c7-000c-46d7-b03a-751c8005c39d" />
+
+From the dashboard I could see a transaction lookup field so I put a number and changed it to 1 which I was able to see another customer's transactions details plus credit card data
+
+<img width="949" height="484" alt="2026-07-01_3" src="https://github.com/user-attachments/assets/f73ea07f-c059-4deb-a088-0ff9f150d2d7" />
+
