@@ -1,5 +1,6 @@
 # Hive-Consult-HiveFuel-CTF-Writeup
 This is the walkthrough of the vulnerable Hivefuel web application by HIVE Consult. This repository contain the comprehensive solutions to the following 11 vulnerabilities discovered in the web application.
+
 [V1]  Mass Assignment             
 [V2]  IDOR — Transaction History  
 [V3]  JWT Forgery (weak secret)    
@@ -12,3 +13,7 @@ This is the walkthrough of the vulnerable Hivefuel web application by HIVE Consu
 [V10] Insecure File Upload → RCE   
 [V11] Broken Access Control        
 [V12] Chain: SSRF→JWT→Upload→RCE   
+
+#Overview
+HiveFuel is a fictional nationwide fuel distribution and gas station management platform used by HIVE Energy Ltd. It manages fuel inventory, pump transactions, delivery scheduling, staff payroll, and customer loyalty accounts across multiple stations. It was created by HIVE Consult and Nana Sei Anyemedu for security training and testing for cybersecurity enthusiast and security professionals.
+<img width="1347" height="633" alt="2026-08-05_22-19" src="https://github.com/user-attachments/assets/97eb8ce4-8e03-480e-b389-8d0067016b81" />
